@@ -17,8 +17,8 @@ PCB marking: T90262-S15-V2A
 
 |Pin | Name|
 |---:|:---:|
-| 1 | ?   |
-| 2 | ?   |
+| 1 | TCIRQ |
+| 2 | TCRST |
 | 3 | SDA |
 | 4 | SCL |
 | 5 | VBL |
@@ -56,12 +56,12 @@ PCB marking: T90262-S15-V2A
 |  4 | XTAL1                | 17 | RDA ROUT | 30 | HP Tip (L)  | 43 | SD?  |
 |  5 | XTAL2                | 18 | RDA LOUT | 31 | HP Sleeve   | 44 | ? |
 |  6 | cap                  | 19 | via      | 32 | HP Ring (R) | 45 | ? |
-|  7 | cap                  | 20 | via      | 33 | via         | 46 | ? |
+|  7 | cap                  | 20 | via      | 33 | TCRST       | 46 | ? |
 |  8 | cap                  | 21 | via      | 34 | via         | 47 | ? |
 |  9 | via                  | 22 | MIC1     | 35 | cap - gnd   | 48 | ? |
 | 10 | dnp                  | 23 | MIC2     | 36 | via         | 49 | ? |
-| 11 | cap - res 1.3M - gnd | 24 | via      | 37 | via         | 50 | ? |
-| 12 | VCC2?                | 25 | via      | 38 | via         | 51 | ADC buttons |
+| 11 | cap - res 1.3M - gnd | 24 | SCL      | 37 | via         | 50 | ? |
+| 12 | VCC2?                | 25 | SDA      | 38 | via         | 51 | ADC buttons |
 | 13 | AVCC?                | 26 | via      | 39 | via         | 52 | ? |
 
 
